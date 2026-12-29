@@ -1,0 +1,2 @@
+# atestat
+orar automatizat
